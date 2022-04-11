@@ -23,7 +23,7 @@ You have to identify two cables: the **signal** cable, where signals will be sen
 
 We will be using T-Type cable clamps to safely secure the cables that we're going to hijack. In order to do that, you will have to remove a bit of electrical insulation.
 
-Use sharp knife to slowly peel off some of insulation.
+Use a sharp knife to slowly peel off some of the insulation.
 
 **WARNING: Please be gentle, it's possible for you to accidentally cut the wire**
 
@@ -31,7 +31,7 @@ Use sharp knife to slowly peel off some of insulation.
 
 ## Step 3: Apply the clamp
 
-Apply T-Type clamp to the exposed wire.
+Apply a T-Type clamp to the exposed wire.
 
 | Installing | After installed |
 | - | - |
@@ -39,7 +39,7 @@ Apply T-Type clamp to the exposed wire.
 
 ## Step 4: Prepare cable for insertion
 
-These cables will be connected between the clamp, and 5V relay. You have to prepare it first; one end is a flat connector to be inserted into the clamp, and the other end is a regular rounded connector to plug into relay.
+These cables will be connected between the clamp and a 5V relay. You have to prepare it first; one end will be a flat connector to be inserted into the clamp, and the other end will be a regular rounded connector to plug into the relay.
 
 <table>
 <tr>
@@ -64,8 +64,8 @@ Complete the circuit
 | - | - |
 | ![IMG_0646](https://user-images.githubusercontent.com/22584594/162786721-25f41fe1-4b24-4878-a41f-6461166bdff5.jpg) | ![IMG_0663](https://user-images.githubusercontent.com/22584594/162786732-41198093-9bac-4da7-a5fa-72cde7348caf.jpg) |
 
-## Step 6: Plug to the power
+## Step 6: Power the device
 
-Connect to any 5V power source and should be ready to go!
+Connect to any 5V power source and it should be ready to go!
 
 ![IMG_0662](https://user-images.githubusercontent.com/22584594/162787789-ae15a9e7-e12a-40f7-8b70-6abbd9769549.jpg)
