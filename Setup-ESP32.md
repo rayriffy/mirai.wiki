@@ -61,3 +61,9 @@ Complete the circuit
 | At T-type clamp | At 5V relay |
 | - | - |
 | ![IMG_0646](https://user-images.githubusercontent.com/22584594/162786721-25f41fe1-4b24-4878-a41f-6461166bdff5.jpg) | ![IMG_0663](https://user-images.githubusercontent.com/22584594/162786732-41198093-9bac-4da7-a5fa-72cde7348caf.jpg) |
+
+## Step 6: Plug to the power
+
+Connect to any 5V power source and should be ready to go!
+
+![IMG_0662](https://user-images.githubusercontent.com/22584594/162787789-ae15a9e7-e12a-40f7-8b70-6abbd9769549.jpg)
