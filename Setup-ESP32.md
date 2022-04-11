@@ -13,15 +13,15 @@ Connect ESP32 into a computer. Then, load file from [esp.ino](https://github.com
 
 ### Step 1: Read arcade schematics
 
-Every arcade cabinets always comes with it's own service manual which details all of the schematics of the machine.
+Every arcade cabinet comes with its service manual which details all of the schematics of the machine.
 
-You have to identify 2 cables, **signal** cable where signal being sent when coin has been inserted and **ground** cable that uses to complete the circuit with that signal cable.
+You have to identify two cables: the **signal** cable, where signals will be sent when a coin has been inserted, and the **ground** cable that completes the circuit with said signal cable.
 
-**Failure to do this could result in permanent damage to arcade cabinet**
+**Failure to do this could result in permanent damage to the arcade cabinet**
 
-### Step 2: Expose copper inside the line
+### Step 2: Expose the copper wiring inside the line
 
-We have to use T-Type cable clamp to safely secure cable that we're going to be hijacked. In order to that, you have to remove a bit of electrical insulation.
+We will be using T-Type cable clamps to safely secure the cables that we're going to hijack. In order to do that, you will have to remove a bit of electrical insulation.
 
 Use sharp knife to slowly peel off some of insulation.
 
