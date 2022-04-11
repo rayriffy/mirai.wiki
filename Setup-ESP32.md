@@ -1,7 +1,5 @@
 ## Prerequisites
 
-
-- Store ID
 - Arcade ID
 - Local IP address of Raspberry Pi server
 
