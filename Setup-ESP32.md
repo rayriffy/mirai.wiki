@@ -1,8 +1,8 @@
 ## Prerequisites
 
 
-- Store ID (can be found in admin dashboard)
-- Arcade ID (can be found in admin dashboard)
+- Store ID
+- Arcade ID
 - Local IP address of Raspberry Pi server
 
 ## Part 1: Writing firmware into ESP32
@@ -35,4 +35,29 @@ Apply T-Type clamp to the exposed wire.
 | - | - |
 | ![IMG_0640](https://user-images.githubusercontent.com/22584594/162782927-d3051ac3-a7d8-4140-9f97-d9270c985a84.jpg) | ![IMG_0644](https://user-images.githubusercontent.com/22584594/162782934-9139b54b-2682-4066-b2a5-82637d0bd791.jpg) |
 
+## Step 4: Prepare cable for insertion
 
+These cables will be connected between the clamp, and 5V relay. You have to prepare it first, one end is a flat connector to be inserted into the clamp, and the other end is a regular rounded connector to plug into relay.
+
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/22584594/162784424-578d910f-9f82-4db5-83ee-d8c1959e39c3.jpg" alt="IMG_0625" />
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/22584594/162784570-ccc969f2-ad36-4a6e-bd34-9a3828eafa75.jpg" alt="IMG_0630" />
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/22584594/162784662-270b7a63-5412-4398-9365-fc89c69b7924.jpg" alt="IMG_0631" />
+</td>
+</tr>
+</table>
+
+## Step 5: Connect everything together
+
+Complete the circuit
+
+
+| At T-type clamp | At 5V relay |
+| - | - |
+| ![IMG_0646](https://user-images.githubusercontent.com/22584594/162786721-25f41fe1-4b24-4878-a41f-6461166bdff5.jpg) | ![IMG_0663](https://user-images.githubusercontent.com/22584594/162786732-41198093-9bac-4da7-a5fa-72cde7348caf.jpg) |
