@@ -7,6 +7,8 @@
 
 ## Part 1: Writing firmware into ESP32
 
+Connect ESP32 into a computer. Then, load file from [esp.ino](https://github.com/rayriffy/mirai/blob/master/esp/esp.ino). After that, change the value of all necessary variables (`WIFI_SSID`, `WIFI_PASSWORD`, `ARCADE_ID`, `SERVER_ADDRESS`). Finally, choose build target to ESP32 then compile and upload software into the module.
+
 ## Part 2: Install into arcade cabinets
 
 ### Step 1: Read arcade schematics
