@@ -2,6 +2,7 @@
 
 - Arcade ID
 - Local IP address of Raspberry Pi server
+- Wi-Fi network credentials that able to communicate with Raspberry Pi server
 
 ## Part 1: Writing firmware into ESP32
 
