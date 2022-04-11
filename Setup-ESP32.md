@@ -33,7 +33,7 @@ Use a sharp knife to slowly peel off some of the insulation.
 
 Apply a T-Type clamp to the exposed wire.
 
-| Installing | After installed |
+| Installing | After installation |
 | - | - |
 | ![IMG_0640](https://user-images.githubusercontent.com/22584594/162782927-d3051ac3-a7d8-4140-9f97-d9270c985a84.jpg) | ![IMG_0644](https://user-images.githubusercontent.com/22584594/162782934-9139b54b-2682-4066-b2a5-82637d0bd791.jpg) |
 
