@@ -7,7 +7,7 @@
 
 ## Part 1: Writing firmware into ESP32
 
-Connect ESP32 into a computer. Then, load file from [esp.ino](https://github.com/rayriffy/mirai/blob/master/esp/esp.ino). After that, change the value of all necessary variables (`WIFI_SSID`, `WIFI_PASSWORD`, `ARCADE_ID`, `SERVER_ADDRESS`). Finally, choose build target to ESP32 then compile and upload software into the module.
+Connect ESP32 to a computer. Then, load file from [esp.ino](https://github.com/rayriffy/mirai/blob/master/esp/esp.ino). After that, change the value of all necessary variables (`WIFI_SSID`, `WIFI_PASSWORD`, `ARCADE_ID`, `SERVER_ADDRESS`). Finally, choose build target to ESP32 then compile and upload software into the module.
 
 ## Part 2: Install into arcade cabinets
 
@@ -17,7 +17,7 @@ Every arcade cabinet comes with its service manual which details all of the sche
 
 You have to identify two cables: the **signal** cable, where signals will be sent when a coin has been inserted, and the **ground** cable that completes the circuit with said signal cable.
 
-**Failure to do this could result in permanent damage to the arcade cabinet**
+**Failure to do this could result in permanent damage to the arcade cabinet. Use utmost caution.**
 
 ### Step 2: Expose the copper wiring inside the line
 
@@ -39,7 +39,7 @@ Apply T-Type clamp to the exposed wire.
 
 ## Step 4: Prepare cable for insertion
 
-These cables will be connected between the clamp, and 5V relay. You have to prepare it first, one end is a flat connector to be inserted into the clamp, and the other end is a regular rounded connector to plug into relay.
+These cables will be connected between the clamp, and 5V relay. You have to prepare it first; one end is a flat connector to be inserted into the clamp, and the other end is a regular rounded connector to plug into relay.
 
 <table>
 <tr>
